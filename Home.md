@@ -100,10 +100,4 @@ TVモードで使用する場合は、ドック横のUSB端子に接続してく
 8. [[化石復元]]
 9. [[野生色厳選]]
 10. [[通信交換]]
-  
-  
-  
-Copyright (c) 2019 celclow  
-Released under the MIT license  
-https://opensource.org/licenses/mit-license.php
 
